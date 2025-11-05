@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nosotros - TechZone</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/category-styles.css">
+    <link rel="stylesheet" href="css/pages-styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-desktop"></i>
+                    <span>TechZone</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li class="dropdown">
+                        <a href="productos.html" class="nav-link">Productos <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="laptops.html">Laptops</a>
+                            <a href="all-in-one.html">Todo en Uno</a>
+                            <a href="desktop.html">PCs de Escritorio</a>
+                        </div>
+                    </li>
+                    <li><a href="carrito.html" class="nav-link">Carrito</a></li>
+                    <li><a href="ofertas.html" class="nav-link">Ofertas</a></li>
+                    <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+                    <li><a href="sobre-nosotros.html" class="nav-link active">Sobre Nosotros</a></li>
+                </ul>
+                <div class="nav-icons">
+                    <button class="cart-btn" onclick="toggleCart()">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </button>
+                    <button class="favorites-btn" onclick="toggleFavorites()">
+                        <i class="fas fa-heart"></i>
+                        <span class="favorites-count">0</span>
+                    </button>
+                    <button class="menu-toggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- About Header -->
+        <section class="about-header">
+            <div class="container">
+                <div class="about-hero">
+                    <div class="about-content">
+                        <h1 class="about-title">
+                            <i class="fas fa-users"></i>
+                            Sobre TechZone
+                        </h1>
+                        <p class="about-subtitle">Innovación tecnológica desde 2015</p>
+                        <p class="about-description">
+                            Somos más que una tienda de tecnología. Somos pioneros en democratizar 
+                            el acceso a la innovación, conectando a las personas con las herramientas 
+                            que transforman sus vidas y potencian sus sueños.
+                        </p>
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <span class="stat-number">10+</span>
+                                <span class="stat-label">Años de Experiencia</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">50K+</span>
+                                <span class="stat-label">Clientes Satisfechos</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">500+</span>
+                                <span class="stat-label">Productos Disponibles</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=600&h=400&fit=crop" alt="Equipo TechZone" class="floating-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Story -->
+        <section class="our-story">
+            <div class="container">
+                <div class="story-content">
+                    <div class="story-text">
+                        <h2>Nuestra Historia</h2>
+                        <p>
+                            TechZone nació en 2015 de una visión simple pero poderosa: hacer que la tecnología 
+                            de vanguardia sea accesible para todos. Fundada por un grupo de ingenieros y 
+                            emprendedores apasionados por la innovación, comenzamos como una pequeña tienda 
+                            local con un gran sueño.
+                        </p>
+                        <p>
+                            Lo que comenzó en un modesto local de 50 metros cuadrados, hoy se ha convertido 
+                            en una empresa líder con presencia nacional, más de 100 empleados y la confianza 
+                            de miles de clientes que han encontrado en nosotros no solo productos, sino 
+                            soluciones completas para sus necesidades tecnológicas.
+                        </p>
+                        <p>
+                            Nuestro crecimiento ha sido orgánico, basado en la satisfacción del cliente, 
+                            la calidad de nuestros productos y un servicio que va más allá de la venta. 
+                            Cada cliente que atendemos es parte de nuestra familia TechZone.
+                        </p>
+                    </div>
+                    <div class="story-timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-year">2015</div>
+                            <div class="timeline-content">
+                                <h4>Los Inicios</h4>
+                                <p>Apertura de nuestra primera tienda con 5 empleados y 50 productos.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2017</div>
+                            <div class="timeline-content">
+                                <h4>Expansión Digital</h4>
+                                <p>Lanzamiento de nuestra plataforma online y servicio de entrega nacional.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2019</div>
+                            <div class="timeline-content">
+                                <h4>Certificaciones</h4>
+                                <p>Obtención de certificaciones como partner oficial de las principales marcas.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2021</div>
+                            <div class="timeline-content">
+                                <h4>Centro de Servicio</h4>
+                                <p>Apertura de nuestro centro de servicio técnico especializado.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2024</div>
+                            <div class="timeline-content">
+                                <h4>Líderes del Mercado</h4>
+                                <p>Reconocidos como la tienda de tecnología #1 en satisfacción del cliente.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mission Vision Values -->
+        <section class="mvv-section">
+            <div class="container">
+                <div class="mvv-grid">
+                    <div class="mvv-card mission">
+                        <div class="mvv-icon">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h3>Nuestra Misión</h3>
+                        <p>
+                            Democratizar el acceso a la tecnología de vanguardia, proporcionando 
+                            soluciones innovadoras que impulsen la productividad, creatividad y 
+                            crecimiento de nuestros clientes, con un servicio excepcional que 
+                            supere sus expectativas.
+                        </p>
+                    </div>
+                    
+                    <div class="mvv-card vision">
+                        <div class="mvv-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3>Nuestra Visión</h3>
+                        <p>
+                            Ser la empresa líder en tecnología de América Latina, reconocida por 
+                            nuestra excelencia en productos, innovación en servicios y compromiso 
+                            inquebrantable con la satisfacción del cliente y el desarrollo 
+                            tecnológico de la región.
+                        </p>
+                    </div>
+                    
+                    <div class="mvv-card values">
+                        <div class="mvv-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>Nuestros Valores</h3>
+                        <div class="values-list">
+                            <div class="value-item">
+                                <i class="fas fa-star"></i>
+                                <span><strong>Excelencia:</strong> Buscamos la perfección en cada detalle</span>
+                            </div>
+                            <div class="value-item">
+                                <i class="fas fa-handshake"></i>
+                                <span><strong>Integridad:</strong> Actuamos con honestidad y transparencia</span>
+                            </div>
+                            <div class="value-item">
+                                <i class="fas fa-lightbulb"></i>
+                                <span><strong>Innovación:</strong> Abrazamos el cambio y la mejora continua</span>
+                            </div>
+                            <div class="value-item">
+                                <i class="fas fa-users"></i>
+                                <span><strong>Compromiso:</strong> Con nuestros clientes, empleados y comunidad</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section class="team-section">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="title-line"></span>
+                    Nuestro Equipo Directivo
+                    <span class="title-line"></span>
+                </h2>
+                <div class="team-grid">
+                    <div class="team-member">
+                        <div class="member-image">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop&crop=face" alt="Carlos Mendoza">
+                            <div class="member-overlay">
+                                <div class="social-links">
+                                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#"><i class="fab fa-twitter"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h4>Carlos Mendoza</h4>
+                            <p class="member-role">CEO & Fundador</p>
+                            <p class="member-bio">
+                                Ingeniero en Sistemas con 15 años de experiencia en el sector tecnológico. 
+                                Visionario y líder apasionado por la innovación.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="team-member">
+                        <div class="member-image">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=300&h=300&fit=crop&crop=face" alt="Ana García">
+                            <div class="member-overlay">
+                                <div class="social-links">
+                                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#"><i class="fab fa-twitter"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h4>Ana García</h4>
+                            <p class="member-role">CTO</p>
+                            <p class="member-bio">
+                                Experta en tecnologías emergentes y arquitectura de sistemas. 
+                                Lidera nuestro equipo de desarrollo e innovación tecnológica.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="team-member">
+                        <div class="member-image">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&h=300&fit=crop&crop=face" alt="Roberto Silva">
+                            <div class="member-overlay">
+                                <div class="social-links">
+                                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#"><i class="fab fa-twitter"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h4>Roberto Silva</h4>
+                            <p class="member-role">Director de Ventas</p>
+                            <p class="member-bio">
+                                Especialista en estrategias comerciales y relaciones con clientes. 
+                                Responsable de nuestro crecimiento y expansión de mercado.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="team-member">
+                        <div class="member-image">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=300&h=300&fit=crop&crop=face" alt="María López">
+                            <div class="member-overlay">
+                                <div class="social-links">
+                                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#"><i class="fab fa-twitter"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h4>María López</h4>
+                            <p class="member-role">Directora de Servicio al Cliente</p>
+                            <p class="member-bio">
+                                Psicóloga organizacional especializada en experiencia del cliente. 
+                                Garantiza la excelencia en nuestro servicio y soporte técnico.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements -->
+        <section class="achievements">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="title-line"></span>
+                    Nuestros Logros
+                    <span class="title-line"></span>
+                </h2>
+                <div class="achievements-grid">
+                    <div class="achievement-card">
+                        <div class="achievement-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h4>Mejor Tienda de Tecnología 2023</h4>
+                        <p>Reconocimiento otorgado por la Cámara de Comercio por excelencia en servicio al cliente.</p>
+                    </div>
+                    
+                    <div class="achievement-card">
+                        <div class="achievement-icon">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <h4>Certificación ISO 9001</h4>
+                        <p>Certificación internacional en sistemas de gestión de calidad y mejora continua.</p>
+                    </div>
+                    
+                    <div class="achievement-card">
+                        <div class="achievement-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <h4>Partner Oficial Premium</h4>
+                        <p>Reconocimiento como socio premium de las principales marcas tecnológicas mundiales.</p>
+                    </div>
+                    
+                    <div class="achievement-card">
+                        <div class="achievement-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h4>Empresa Sostenible</h4>
+                        <p>Certificación en prácticas ambientales responsables y reciclaje de equipos electrónicos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Company Culture -->
+        <section class="company-culture">
+            <div class="container">
+                <div class="culture-content">
+                    <div class="culture-text">
+                        <h2>Nuestra Cultura Empresarial</h2>
+                        <p>
+                            En TechZone creemos que las mejores innovaciones surgen cuando las personas 
+                            talentosas trabajan en un ambiente de colaboración, respeto y crecimiento mutuo. 
+                            Nuestra cultura se basa en la pasión por la tecnología y el compromiso con 
+                            la excelencia.
+                        </p>
+                        
+                        <div class="culture-features">
+                            <div class="culture-feature">
+                                <i class="fas fa-graduation-cap"></i>
+                                <div>
+                                    <h4>Desarrollo Profesional</h4>
+                                    <p>Invertimos en la capacitación continua de nuestro equipo con cursos, certificaciones y conferencias.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="culture-feature">
+                                <i class="fas fa-balance-scale"></i>
+                                <div>
+                                    <h4>Balance Vida-Trabajo</h4>
+                                    <p>Promovemos un equilibrio saludable con horarios flexibles y espacios de bienestar.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="culture-feature">
+                                <i class="fas fa-lightbulb"></i>
+                                <div>
+                                    <h4>Innovación Abierta</h4>
+                                    <p>Fomentamos la creatividad y las ideas disruptivas de todos los miembros del equipo.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="culture-feature">
+                                <i class="fas fa-heart"></i>
+                                <div>
+                                    <h4>Responsabilidad Social</h4>
+                                    <p>Participamos activamente en programas comunitarios y de educación tecnológica.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="culture-stats">
+                        <div class="stat-card">
+                            <div class="stat-number">95%</div>
+                            <div class="stat-label">Satisfacción Empleados</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">100+</div>
+                            <div class="stat-label">Profesionales</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">40h</div>
+                            <div class="stat-label">Capacitación Anual</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">15</div>
+                            <div class="stat-label">Países Representados</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>¿Quieres ser parte de TechZone?</h2>
+                    <p>Únete a nuestro equipo de profesionales apasionados por la tecnología y ayúdanos a construir el futuro digital.</p>
+                    <div class="cta-buttons">
+                        <a href="contacto.html" class="btn btn-primary">
+                            <i class="fas fa-briefcase"></i>
+                            Ver Oportunidades
+                        </a>
+                        <a href="productos.html" class="btn btn-secondary">
+                            <i class="fas fa-shopping-bag"></i>
+                            Explorar Productos
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>TechZone</h4>
+                    <p>Tu tienda de confianza para computadores y tecnología.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="productos.html">Productos</a></li>
+                        <li><a href="ofertas.html">Ofertas</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categorías</h4>
+                    <ul>
+                        <li><a href="laptops.html">Laptops</a></li>
+                        <li><a href="all-in-one.html">Todo en Uno</a></li>
+                        <li><a href="desktop.html">PCs de Escritorio</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 TechZone. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div id="favorites-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Productos Favoritos</h3>
+                <span class="close" onclick="closeFavorites()">&times;</span>
+            </div>
+            <div id="favorites-list" class="favorites-list"></div>
+        </div>
+    </div>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Carrito de Compras</h3>
+                <span class="close" onclick="closeCart()">&times;</span>
+            </div>
+            <div id="cart-modal-list" class="cart-modal-list"></div>
+        </div>
+    </div>
+
+    <script src="js/products.js"></script>
+    <script src="js/sobre-nosotros.js"></script>
+</body>
+</html>

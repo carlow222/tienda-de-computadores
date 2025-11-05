@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechZone - Tienda de Computadores</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-desktop"></i>
+                    <span>TechZone</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li class="dropdown">
+                        <a href="productos.html" class="nav-link">Productos <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="laptops.html">Laptops</a>
+                            <a href="all-in-one.html">Todo en Uno</a>
+                            <a href="desktop.html">PCs de Escritorio</a>
+                        </div>
+                    </li>
+                    <li><a href="carrito.html" class="nav-link">Carrito</a></li>
+                    <li><a href="ofertas.html" class="nav-link">Ofertas</a></li>
+                    <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+                    <li><a href="sobre-nosotros.html" class="nav-link">Sobre Nosotros</a></li>
+                </ul>
+                <div class="nav-icons">
+                    <button class="cart-btn" onclick="toggleCart()">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </button>
+                    <button class="favorites-btn" onclick="toggleFavorites()">
+                        <i class="fas fa-heart"></i>
+                        <span class="favorites-count">0</span>
+                    </button>
+                    <button class="menu-toggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="glitch-text">Bienvenido a TechZone</h1>
+                <p class="hero-subtitle">La revolución tecnológica comienza aquí</p>
+                <p class="hero-description">Descubre el futuro de la computación con nuestra selección premium de equipos de última generación</p>
+                <div class="hero-buttons">
+                    <a href="productos.html" class="btn btn-primary">
+                        <i class="fas fa-rocket"></i>
+                        Explorar Productos
+                    </a>
+                    <a href="ofertas.html" class="btn btn-secondary">
+                        <i class="fas fa-bolt"></i>
+                        Ver Ofertas
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="tech-animation">
+                    <div class="circuit-board"></div>
+                    <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?w=600&h=400&fit=crop" alt="Computadores modernos" class="floating-image">
+                </div>
+            </div>
+        </section>
+
+        <!-- Company Info Section -->
+        <section class="company-info">
+            <div class="container">
+                <div class="info-grid">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <h3>10+ Años de Experiencia</h3>
+                        <p>Líderes en tecnología desde 2015</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>50,000+ Clientes Satisfechos</h3>
+                        <p>Confianza que nos respalda</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-shipping-fast"></i>
+                        </div>
+                        <h3>Envío Gratuito</h3>
+                        <p>En compras superiores a $500</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h3>Soporte Técnico 24/7</h3>
+                        <p>Asistencia especializada siempre</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products Section -->
+        <section class="featured-products">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="title-line"></span>
+                    Productos Destacados
+                    <span class="title-line"></span>
+                </h2>
+                <div id="featured-grid" class="featured-grid">
+                    <!-- Featured products will be loaded here -->
+                </div>
+                <div class="view-all-container">
+                    <a href="productos.html" class="btn btn-outline">
+                        <i class="fas fa-th-large"></i>
+                        Ver Todos los Productos
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Preview -->
+        <section class="categories-preview">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="title-line"></span>
+                    Explora por Categorías
+                    <span class="title-line"></span>
+                </h2>
+                <div class="category-grid">
+                    <a href="laptops.html" class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-laptop"></i>
+                        </div>
+                        <h3>Laptops</h3>
+                        <p>Portabilidad y rendimiento</p>
+                        <div class="category-overlay">
+                            <span>Ver Laptops</span>
+                        </div>
+                    </a>
+                    <a href="all-in-one.html" class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-desktop"></i>
+                        </div>
+                        <h3>Todo en Uno</h3>
+                        <p>Elegancia y funcionalidad</p>
+                        <div class="category-overlay">
+                            <span>Ver Todo en Uno</span>
+                        </div>
+                    </a>
+                    <a href="desktop.html" class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-computer"></i>
+                        </div>
+                        <h3>PCs de Escritorio</h3>
+                        <p>Máximo rendimiento</p>
+                        <div class="category-overlay">
+                            <span>Ver PCs</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Preview Section -->
+        <section class="about-preview">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2>¿Por qué elegir TechZone?</h2>
+                        <p>Somos más que una tienda de computadores. Somos tu socio tecnológico, comprometidos con brindarte las mejores soluciones para impulsar tu productividad y creatividad.</p>
+                        <div class="features-list">
+                            <div class="feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Productos de marcas líderes</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Garantía extendida incluida</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Asesoría técnica especializada</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Precios competitivos</span>
+                            </div>
+                        </div>
+                        <a href="sobre-nosotros.html" class="btn btn-primary">
+                            <i class="fas fa-info-circle"></i>
+                            Conoce Más Sobre Nosotros
+                        </a>
+                    </div>
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=500&h=400&fit=crop" alt="Equipo TechZone" class="floating-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>TechZone</h4>
+                    <p>Tu tienda de confianza para computadores y tecnología.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="productos.html">Productos</a></li>
+                        <li><a href="ofertas.html">Ofertas</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categorías</h4>
+                    <ul>
+                        <li><a href="laptops.html">Laptops</a></li>
+                        <li><a href="all-in-one.html">Todo en Uno</a></li>
+                        <li><a href="desktop.html">PCs de Escritorio</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 TechZone. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Favorites Modal -->
+    <div id="favorites-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Productos Favoritos</h3>
+                <span class="close" onclick="closeFavorites()">&times;</span>
+            </div>
+            <div id="favorites-list" class="favorites-list">
+                <!-- Favorite products will be displayed here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="js/products.js"></script>
+    <script src="js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ofertas Especiales - TechZone</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/category-styles.css">
+    <link rel="stylesheet" href="css/pages-styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-desktop"></i>
+                    <span>TechZone</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li class="dropdown">
+                        <a href="productos.html" class="nav-link">Productos <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="laptops.html">Laptops</a>
+                            <a href="all-in-one.html">Todo en Uno</a>
+                            <a href="desktop.html">PCs de Escritorio</a>
+                        </div>
+                    </li>
+                    <li><a href="carrito.html" class="nav-link">Carrito</a></li>
+                    <li><a href="ofertas.html" class="nav-link active">Ofertas</a></li>
+                    <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+                    <li><a href="sobre-nosotros.html" class="nav-link">Sobre Nosotros</a></li>
+                </ul>
+                <div class="nav-icons">
+                    <button class="cart-btn" onclick="toggleCart()">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </button>
+                    <button class="favorites-btn" onclick="toggleFavorites()">
+                        <i class="fas fa-heart"></i>
+                        <span class="favorites-count">0</span>
+                    </button>
+                    <button class="menu-toggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Offers Header -->
+        <section class="offers-header">
+            <div class="container">
+                <div class="offers-hero">
+                    <div class="offers-content">
+                        <h1 class="offers-title">
+                            <i class="fas fa-fire"></i>
+                            Ofertas Especiales
+                        </h1>
+                        <p class="offers-subtitle">¡Aprovecha estos descuentos increíbles!</p>
+                        <p class="offers-description">
+                            Encuentra la mejor tecnología a precios únicos. Ofertas limitadas por tiempo 
+                            y stock disponible. ¡No dejes pasar estas oportunidades!
+                        </p>
+                        <div class="offers-timer">
+                            <div class="timer-item">
+                                <span class="timer-number" id="days">15</span>
+                                <span class="timer-label">Días</span>
+                            </div>
+                            <div class="timer-item">
+                                <span class="timer-number" id="hours">08</span>
+                                <span class="timer-label">Horas</span>
+                            </div>
+                            <div class="timer-item">
+                                <span class="timer-number" id="minutes">45</span>
+                                <span class="timer-label">Minutos</span>
+                            </div>
+                            <div class="timer-item">
+                                <span class="timer-number" id="seconds">30</span>
+                                <span class="timer-label">Segundos</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="offers-image">
+                        <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=600&h=400&fit=crop" alt="Ofertas TechZone" class="floating-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Offer Categories -->
+        <section class="offer-categories">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="title-line"></span>
+                    Categorías en Oferta
+                    <span class="title-line"></span>
+                </h2>
+                <div class="offer-category-grid">
+                    <div class="offer-category-card" onclick="filterOffersByCategory('laptops')">
+                        <div class="category-icon">
+                            <i class="fas fa-laptop"></i>
+                        </div>
+                        <h3>Laptops</h3>
+                        <p class="discount-range">Hasta 20% OFF</p>
+                        <div class="category-count">3 ofertas</div>
+                    </div>
+                    <div class="offer-category-card" onclick="filterOffersByCategory('all-in-one')">
+                        <div class="category-icon">
+                            <i class="fas fa-desktop"></i>
+                        </div>
+                        <h3>Todo en Uno</h3>
+                        <p class="discount-range">Hasta 18% OFF</p>
+                        <div class="category-count">1 oferta</div>
+                    </div>
+                    <div class="offer-category-card" onclick="filterOffersByCategory('desktop')">
+                        <div class="category-icon">
+                            <i class="fas fa-computer"></i>
+                        </div>
+                        <h3>PCs de Escritorio</h3>
+                        <p class="discount-range">Hasta 15% OFF</p>
+                        <div class="category-count">2 ofertas</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Flash Deals -->
+        <section class="flash-deals">
+            <div class="container">
+                <div class="flash-header">
+                    <h2>
+                        <i class="fas fa-bolt"></i>
+                        Ofertas Flash
+                    </h2>
+                    <div class="flash-timer">
+                        <span>Termina en: </span>
+                        <span class="flash-countdown">02:45:30</span>
+                    </div>
+                </div>
+                <div id="flash-deals-grid" class="flash-deals-grid">
+                    <!-- Flash deals will be loaded here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- All Offers -->
+        <section class="all-offers">
+            <div class="container">
+                <div class="offers-controls">
+                    <h2>Todas las Ofertas</h2>
+                    <div class="filters-group">
+                        <select id="category-filter" class="filter-select">
+                            <option value="">Todas las categorías</option>
+                            <option value="laptops">Laptops</option>
+                            <option value="all-in-one">Todo en Uno</option>
+                            <option value="desktop">PCs de Escritorio</option>
+                        </select>
+                        <select id="discount-filter" class="filter-select">
+                            <option value="">Todos los descuentos</option>
+                            <option value="0-10">0% - 10%</option>
+                            <option value="10-15">10% - 15%</option>
+                            <option value="15-20">15% - 20%</option>
+                            <option value="20+">20% o más</option>
+                        </select>
+                        <select id="sort-offers" class="filter-select">
+                            <option value="">Ordenar por</option>
+                            <option value="discount-desc">Mayor descuento</option>
+                            <option value="discount-asc">Menor descuento</option>
+                            <option value="price-asc">Precio: Menor a Mayor</option>
+                            <option value="price-desc">Precio: Mayor a Menor</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div id="offers-grid" class="offers-grid">
+                    <!-- All offers will be loaded here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Offer Benefits -->
+        <section class="offer-benefits">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="title-line"></span>
+                    Beneficios Exclusivos
+                    <span class="title-line"></span>
+                </h2>
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-shipping-fast"></i>
+                        </div>
+                        <h3>Envío Express Gratis</h3>
+                        <p>En todas las compras con descuento. Recibe tu producto en 24-48 horas.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-undo"></i>
+                        </div>
+                        <h3>Devolución Extendida</h3>
+                        <p>60 días para devolver productos en oferta. Sin preguntas, sin complicaciones.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h3>Instalación Gratuita</h3>
+                        <p>Servicio técnico incluido para configurar tu nuevo equipo sin costo adicional.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-credit-card"></i>
+                        </div>
+                        <h3>Financiamiento 0%</h3>
+                        <p>Paga en cuotas sin intereses. Hasta 12 meses para productos en oferta.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Signup -->
+        <section class="newsletter-signup">
+            <div class="container">
+                <div class="newsletter-content">
+                    <div class="newsletter-text">
+                        <h2>¡No te pierdas ninguna oferta!</h2>
+                        <p>Suscríbete a nuestro newsletter y sé el primero en conocer las mejores ofertas y lanzamientos exclusivos.</p>
+                    </div>
+                    <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+                        <input type="email" placeholder="Tu correo electrónico" required>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                            Suscribirse
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>TechZone</h4>
+                    <p>Tu tienda de confianza para computadores y tecnología.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="productos.html">Productos</a></li>
+                        <li><a href="ofertas.html">Ofertas</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categorías</h4>
+                    <ul>
+                        <li><a href="laptops.html">Laptops</a></li>
+                        <li><a href="all-in-one.html">Todo en Uno</a></li>
+                        <li><a href="desktop.html">PCs de Escritorio</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 TechZone. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div id="favorites-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Productos Favoritos</h3>
+                <span class="close" onclick="closeFavorites()">&times;</span>
+            </div>
+            <div id="favorites-list" class="favorites-list"></div>
+        </div>
+    </div>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Carrito de Compras</h3>
+                <span class="close" onclick="closeCart()">&times;</span>
+            </div>
+            <div id="cart-modal-list" class="cart-modal-list"></div>
+        </div>
+    </div>
+
+    <script src="js/products.js"></script>
+    <script src="js/ofertas.js"></script>
+</body>
+</html>

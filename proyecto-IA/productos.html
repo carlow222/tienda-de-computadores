@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos - TechZone</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-desktop"></i>
+                    <span>TechZone</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li class="dropdown">
+                        <a href="productos.html" class="nav-link active">Productos <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="laptops.html">Laptops</a>
+                            <a href="all-in-one.html">Todo en Uno</a>
+                            <a href="desktop.html">PCs de Escritorio</a>
+                        </div>
+                    </li>
+                    <li><a href="carrito.html" class="nav-link">Carrito</a></li>
+                    <li><a href="ofertas.html" class="nav-link">Ofertas</a></li>
+                    <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+                    <li><a href="sobre-nosotros.html" class="nav-link">Sobre Nosotros</a></li>
+                </ul>
+                <div class="nav-icons">
+                    <button class="cart-btn" onclick="toggleCart()">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </button>
+                    <button class="favorites-btn" onclick="toggleFavorites()">
+                        <i class="fas fa-heart"></i>
+                        <span class="favorites-count">0</span>
+                    </button>
+                    <button class="menu-toggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">
+                    <i class="fas fa-laptop"></i>
+                    Todos los Productos
+                </h1>
+                <p class="page-subtitle">Descubre nuestra completa gama de computadores</p>
+            </div>
+        </section>
+
+        <!-- Categories Filter -->
+        <section class="categories-filter">
+            <div class="container">
+                <div class="filter-tabs">
+                    <button class="filter-tab active" onclick="filterByCategory('all')">
+                        <i class="fas fa-th-large"></i>
+                        Todos
+                    </button>
+                    <button class="filter-tab" onclick="filterByCategory('laptops')">
+                        <i class="fas fa-laptop"></i>
+                        Laptops
+                    </button>
+                    <button class="filter-tab" onclick="filterByCategory('all-in-one')">
+                        <i class="fas fa-desktop"></i>
+                        Todo en Uno
+                    </button>
+                    <button class="filter-tab" onclick="filterByCategory('desktop')">
+                        <i class="fas fa-computer"></i>
+                        PCs de Escritorio
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section class="products-section">
+            <div class="container">
+                <div class="products-controls">
+                    <div class="filters-group">
+                        <select id="price-filter" class="filter-select">
+                            <option value="">Filtrar por precio</option>
+                            <option value="0-1000">$0 - $1,000</option>
+                            <option value="1000-2000">$1,000 - $2,000</option>
+                            <option value="2000-3000">$2,000 - $3,000</option>
+                            <option value="3000+">$3,000+</option>
+                        </select>
+                        <select id="brand-filter" class="filter-select">
+                            <option value="">Todas las marcas</option>
+                            <option value="Dell">Dell</option>
+                            <option value="HP">HP</option>
+                            <option value="Lenovo">Lenovo</option>
+                            <option value="ASUS">ASUS</option>
+                            <option value="Apple">Apple</option>
+                        </select>
+                        <select id="sort-filter" class="filter-select">
+                            <option value="">Ordenar por</option>
+                            <option value="price-asc">Precio: Menor a Mayor</option>
+                            <option value="price-desc">Precio: Mayor a Menor</option>
+                            <option value="name-asc">Nombre: A-Z</option>
+                            <option value="name-desc">Nombre: Z-A</option>
+                        </select>
+                    </div>
+                    <div class="view-controls">
+                        <button class="view-btn active" onclick="changeView('grid')" title="Vista en cuadrícula">
+                            <i class="fas fa-th"></i>
+                        </button>
+                        <button class="view-btn" onclick="changeView('list')" title="Vista en lista">
+                            <i class="fas fa-list"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="products-info">
+                    <span id="products-count">Mostrando todos los productos</span>
+                    <button class="clear-filters-btn" onclick="clearAllFilters()" style="display: none;">
+                        <i class="fas fa-times"></i>
+                        Limpiar Filtros
+                    </button>
+                </div>
+
+                <div id="products-grid" class="products-grid">
+                    <!-- Products will be loaded here -->
+                </div>
+
+                <div id="no-products" class="no-products" style="display: none;">
+                    <div class="no-products-content">
+                        <i class="fas fa-search"></i>
+                        <h3>No se encontraron productos</h3>
+                        <p>Intenta ajustar los filtros o explora otras categorías</p>
+                        <button class="btn btn-primary" onclick="clearAllFilters()">
+                            <i class="fas fa-refresh"></i>
+                            Mostrar Todos los Productos
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>TechZone</h4>
+                    <p>Tu tienda de confianza para computadores y tecnología.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="productos.html">Productos</a></li>
+                        <li><a href="ofertas.html">Ofertas</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categorías</h4>
+                    <ul>
+                        <li><a href="laptops.html">Laptops</a></li>
+                        <li><a href="all-in-one.html">Todo en Uno</a></li>
+                        <li><a href="desktop.html">PCs de Escritorio</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 TechZone. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Favorites Modal -->
+    <div id="favorites-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Productos Favoritos</h3>
+                <span class="close" onclick="closeFavorites()">&times;</span>
+            </div>
+            <div id="favorites-list" class="favorites-list">
+                <!-- Favorite products will be displayed here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="js/products.js"></script>
+    <script src="js/productos.js"></script>
+</body>
+</html>

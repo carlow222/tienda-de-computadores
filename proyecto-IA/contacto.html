@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - TechZone</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/category-styles.css">
+    <link rel="stylesheet" href="css/pages-styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-desktop"></i>
+                    <span>TechZone</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li class="dropdown">
+                        <a href="productos.html" class="nav-link">Productos <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="laptops.html">Laptops</a>
+                            <a href="all-in-one.html">Todo en Uno</a>
+                            <a href="desktop.html">PCs de Escritorio</a>
+                        </div>
+                    </li>
+                    <li><a href="carrito.html" class="nav-link">Carrito</a></li>
+                    <li><a href="ofertas.html" class="nav-link">Ofertas</a></li>
+                    <li><a href="contacto.html" class="nav-link active">Contacto</a></li>
+                    <li><a href="sobre-nosotros.html" class="nav-link">Sobre Nosotros</a></li>
+                </ul>
+                <div class="nav-icons">
+                    <button class="cart-btn" onclick="toggleCart()">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </button>
+                    <button class="favorites-btn" onclick="toggleFavorites()">
+                        <i class="fas fa-heart"></i>
+                        <span class="favorites-count">0</span>
+                    </button>
+                    <button class="menu-toggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Contact Header -->
+        <section class="contact-header">
+            <div class="container">
+                <div class="contact-hero">
+                    <div class="contact-content">
+                        <h1 class="contact-title">
+                            <i class="fas fa-headset"></i>
+                            Contáctanos
+                        </h1>
+                        <p class="contact-subtitle">Estamos aquí para ayudarte</p>
+                        <p class="contact-description">
+                            Nuestro equipo de expertos está disponible para resolver tus dudas, 
+                            brindarte asesoría técnica y ayudarte a encontrar la solución perfecta 
+                            para tus necesidades tecnológicas.
+                        </p>
+                        <div class="contact-stats">
+                            <div class="stat-item">
+                                <span class="stat-number">24/7</span>
+                                <span class="stat-label">Soporte Disponible</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">&lt;2h</span>
+                                <span class="stat-label">Tiempo de Respuesta</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">98%</span>
+                                <span class="stat-label">Satisfacción Cliente</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-image">
+                        <img src="https://images.unsplash.com/photo-1553484771-371a605b060b?w=600&h=400&fit=crop" alt="Soporte TechZone" class="floating-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Methods -->
+        <section class="contact-methods">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="title-line"></span>
+                    Múltiples Formas de Contactarnos
+                    <span class="title-line"></span>
+                </h2>
+                <div class="methods-grid">
+                    <div class="method-card">
+                        <div class="method-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>Teléfono</h3>
+                        <p>Línea directa para soporte inmediato</p>
+                        <div class="method-info">
+                            <strong>+1 (555) 123-4567</strong>
+                            <span>Lun - Vie: 8:00 AM - 8:00 PM</span>
+                            <span>Sáb - Dom: 9:00 AM - 6:00 PM</span>
+                        </div>
+                        <button class="btn btn-primary" onclick="window.open('tel:+15551234567')">
+                            <i class="fas fa-phone"></i>
+                            Llamar Ahora
+                        </button>
+                    </div>
+
+                    <div class="method-card">
+                        <div class="method-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p>Respuesta garantizada en menos de 2 horas</p>
+                        <div class="method-info">
+                            <strong>soporte@techzone.com</strong>
+                            <span>Ventas: ventas@techzone.com</span>
+                            <span>Técnico: tecnico@techzone.com</span>
+                        </div>
+                        <button class="btn btn-primary" onclick="window.open('mailto:soporte@techzone.com')">
+                            <i class="fas fa-envelope"></i>
+                            Enviar Email
+                        </button>
+                    </div>
+
+                    <div class="method-card">
+                        <div class="method-icon">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <h3>Chat en Vivo</h3>
+                        <p>Asistencia instantánea con nuestros expertos</p>
+                        <div class="method-info">
+                            <strong>Disponible 24/7</strong>
+                            <span>Tiempo promedio: 30 segundos</span>
+                            <span>Soporte multiidioma</span>
+                        </div>
+                        <button class="btn btn-primary" onclick="openLiveChat()">
+                            <i class="fas fa-comments"></i>
+                            Iniciar Chat
+                        </button>
+                    </div>
+
+                    <div class="method-card">
+                        <div class="method-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <h3>WhatsApp</h3>
+                        <p>Soporte rápido y personalizado</p>
+                        <div class="method-info">
+                            <strong>+1 (555) 987-6543</strong>
+                            <span>Lun - Vie: 8:00 AM - 10:00 PM</span>
+                            <span>Respuesta inmediata</span>
+                        </div>
+                        <button class="btn btn-primary" onclick="window.open('https://wa.me/15559876543')">
+                            <i class="fab fa-whatsapp"></i>
+                            Escribir por WhatsApp
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form -->
+        <section class="contact-form-section">
+            <div class="container">
+                <div class="form-layout">
+                    <div class="form-content">
+                        <h2>Envíanos un Mensaje</h2>
+                        <p>Completa el formulario y nos pondremos en contacto contigo lo antes posible.</p>
+                        
+                        <form id="contact-form" class="contact-form" onsubmit="handleContactForm(event)">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="firstName">Nombre *</label>
+                                    <input type="text" id="firstName" name="firstName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastName">Apellido *</label>
+                                    <input type="text" id="lastName" name="lastName" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">Correo Electrónico *</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Teléfono</label>
+                                    <input type="tel" id="phone" name="phone">
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">Asunto *</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">Selecciona un asunto</option>
+                                    <option value="soporte-tecnico">Soporte Técnico</option>
+                                    <option value="consulta-producto">Consulta de Producto</option>
+                                    <option value="cotizacion">Solicitar Cotización</option>
+                                    <option value="garantia">Garantía y Devoluciones</option>
+                                    <option value="facturacion">Facturación</option>
+                                    <option value="sugerencia">Sugerencias</option>
+                                    <option value="otro">Otro</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Mensaje *</label>
+                                <textarea id="message" name="message" rows="6" required placeholder="Describe tu consulta o problema en detalle..."></textarea>
+                            </div>
+                            
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="newsletter" name="newsletter">
+                                    <span class="checkmark"></span>
+                                    Quiero recibir ofertas y novedades por email
+                                </label>
+                            </div>
+                            
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="terms" name="terms" required>
+                                    <span class="checkmark"></span>
+                                    Acepto los <a href="#" onclick="showTerms()">términos y condiciones</a> *
+                                </label>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary submit-btn">
+                                <i class="fas fa-paper-plane"></i>
+                                Enviar Mensaje
+                            </button>
+                        </form>
+                    </div>
+                    
+                    <div class="contact-info">
+                        <div class="info-card">
+                            <h3><i class="fas fa-map-marker-alt"></i> Ubicación</h3>
+                            <div class="info-details">
+                                <p><strong>Tienda Principal</strong></p>
+                                <p>Av. Tecnología 123, Piso 5</p>
+                                <p>Ciudad Tech, CT 12345</p>
+                                <p>Estados Unidos</p>
+                            </div>
+                            <button class="btn btn-outline" onclick="openMap()">
+                                <i class="fas fa-map"></i>
+                                Ver en Mapa
+                            </button>
+                        </div>
+                        
+                        <div class="info-card">
+                            <h3><i class="fas fa-clock"></i> Horarios de Atención</h3>
+                            <div class="schedule">
+                                <div class="schedule-item">
+                                    <span>Lunes - Viernes</span>
+                                    <span>8:00 AM - 8:00 PM</span>
+                                </div>
+                                <div class="schedule-item">
+                                    <span>Sábados</span>
+                                    <span>9:00 AM - 6:00 PM</span>
+                                </div>
+                                <div class="schedule-item">
+                                    <span>Domingos</span>
+                                    <span>10:00 AM - 4:00 PM</span>
+                                </div>
+                                <div class="schedule-item holiday">
+                                    <span>Días Festivos</span>
+                                    <span>Cerrado</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="info-card">
+                            <h3><i class="fas fa-shield-alt"></i> Garantías</h3>
+                            <div class="warranty-info">
+                                <div class="warranty-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Garantía extendida gratuita</span>
+                                </div>
+                                <div class="warranty-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Soporte técnico de por vida</span>
+                                </div>
+                                <div class="warranty-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Devolución 30 días sin preguntas</span>
+                                </div>
+                                <div class="warranty-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Reparación express</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="title-line"></span>
+                    Preguntas Frecuentes
+                    <span class="title-line"></span>
+                </h2>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h3>¿Cuál es el tiempo de entrega?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Ofrecemos entrega express en 24-48 horas para productos en stock en el área metropolitana. Para otras zonas, el tiempo de entrega es de 3-5 días hábiles. El envío es gratuito en compras superiores a $500.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h3>¿Ofrecen garantía en todos los productos?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Sí, todos nuestros productos incluyen garantía del fabricante más una garantía extendida gratuita de TechZone. Además, ofrecemos soporte técnico de por vida y servicio de reparación express.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h3>¿Puedo devolver un producto si no me satisface?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Absolutamente. Ofrecemos devolución sin preguntas durante los primeros 30 días. El producto debe estar en condiciones originales. Nosotros nos encargamos de la recolección sin costo adicional.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h3>¿Realizan instalación y configuración?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Sí, ofrecemos servicio de instalación y configuración gratuito para todos los equipos. Nuestros técnicos certificados se encargan de dejar tu equipo listo para usar, incluyendo transferencia de datos y configuración de software.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h3>¿Tienen opciones de financiamiento?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Ofrecemos múltiples opciones de financiamiento: cuotas sin intereses hasta 12 meses, financiamiento estudiantil con descuentos especiales, y planes empresariales personalizados. Consulta con nuestro equipo de ventas.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h3>¿Ofrecen soporte técnico después de la compra?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Nuestro soporte técnico está disponible 24/7 a través de chat, teléfono, email y WhatsApp. Incluye diagnóstico remoto, actualizaciones de software, resolución de problemas y asesoría técnica sin costo adicional.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>TechZone</h4>
+                    <p>Tu tienda de confianza para computadores y tecnología.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="productos.html">Productos</a></li>
+                        <li><a href="ofertas.html">Ofertas</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categorías</h4>
+                    <ul>
+                        <li><a href="laptops.html">Laptops</a></li>
+                        <li><a href="all-in-one.html">Todo en Uno</a></li>
+                        <li><a href="desktop.html">PCs de Escritorio</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 TechZone. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div id="favorites-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Productos Favoritos</h3>
+                <span class="close" onclick="closeFavorites()">&times;</span>
+            </div>
+            <div id="favorites-list" class="favorites-list"></div>
+        </div>
+    </div>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Carrito de Compras</h3>
+                <span class="close" onclick="closeCart()">&times;</span>
+            </div>
+            <div id="cart-modal-list" class="cart-modal-list"></div>
+        </div>
+    </div>
+
+    <script src="js/products.js"></script>
+    <script src="js/contacto.js"></script>
+</body>
+</html>
